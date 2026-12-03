@@ -1,0 +1,64 @@
+# GLOWLYN Skincare
+
+> GLOWLYN Skincare adalah brand perawatan kulit "soft luxury" dari Indonesia dengan formula lembut untuk merawat skin barrier, mengunci hidrasi, dan menghadirkan kulit sehat bercahaya. Website ini adalah toko online satu halaman: katalog produk, promo flash sale, ulasan pelanggan, FAQ, dan pemesanan via WhatsApp.
+
+## Informasi utama
+- Situs: https://glowlynskincare.vercel.app/
+- WhatsApp resmi: +62 856-4872-0346 (https://wa.me/6285648720346)
+- Bahasa: Indonesia
+- Jenis produk: cleanser, toner, serum, moisturizer, sunscreen, masker, dan paket skincare
+- Fokus masalah kulit: jerawat, komedo, bekas jerawat (PIE/PIH), flek hitam, kulit kering/dehidrasi, kulit sensitif
+
+## Bagian website
+- Beranda: profil brand dan produk unggulan (https://glowlynskincare.vercel.app/#beranda)
+- Belanja: katalog lengkap dengan filter kategori, masalah kulit, dan harga (https://glowlynskincare.vercel.app/#katalog-produk)
+- Promo: flash sale (https://glowlynskincare.vercel.app/#promo)
+- Ulasan: testimoni pelanggan (https://glowlynskincare.vercel.app/#ulasan-pelanggan)
+- FAQ: pertanyaan umum (https://glowlynskincare.vercel.app/#faq)
+- Kontak: hubungi lewat WhatsApp (https://glowlynskincare.vercel.app/#kontak)
+- Lacak Pesanan: cek status pesanan
+
+## Daftar produk (harga dalam Rupiah)
+
+### Moisturizer
+- Ceramide Barrier Gel (Barrier Repair): Rp89.000 (harga normal Rp160.000)
+- Deep Aqua Cream (Barrier): Rp95.000
+
+### Serum
+- Niacinamide 10% Serum (Brightening): Rp85.000 (harga normal Rp130.000)
+- Multi-Hyaluronic Serum (Hyaluronic): Rp92.000
+- C-Glow Vitamin C (Vit C Active): Rp99.000
+
+### Paket Skincare
+- Luminous Series Set (Full Glow): Rp210.000 (harga normal Rp350.000)
+- Paket Acne Care (Bundling Jerawat): Rp185.000 (harga normal Rp270.000)
+- Paket Anti Dark Spot (Bundling Pencerah): Rp195.000 (harga normal Rp285.000)
+- Paket Comedo Control (Bundling Komedo): Rp175.000 (harga normal Rp255.000)
+- Paket PIE & PIH Care (Bundling Bekas Jerawat): Rp199.000 (harga normal Rp290.000)
+- Paket Sensitive Skin (Bundling Kulit Sensitif): Rp189.000 (harga normal Rp275.000)
+
+### Cleanser
+- Purifying Cleanser (Deep Gentle): Rp58.000 (harga normal Rp98.000)
+- Facial Wash Acne Care (Acne Cleansing): Rp65.000 (harga normal Rp95.000)
+- Facial Wash PIE & PIH Care (Post-Acne Care): Rp65.000 (harga normal Rp95.000)
+- Facial Wash Dehydrated Skin (Hydrating Cleanser): Rp65.000 (harga normal Rp95.000)
+- Facial Wash Sensitive Skin (Calming Cleanser): Rp65.000 (harga normal Rp95.000)
+- Facial Wash Comedo Control (Pore Cleansing): Rp65.000 (harga normal Rp95.000)
+- Facial Wash Anti Dark Spot (Brightening Cleanser): Rp65.000 (harga normal Rp95.000)
+
+### Sunscreen
+- UV Watery Sun Shield SPF 50 PA++++ (Sensitive Skin): Rp69.000 (harga normal Rp110.000)
+- Tone-Up SPF 50 (Shield): Rp75.000 (harga normal Rp99.000)
+
+### Toner
+- Cica Clarifying Toner (Clarifying): Rp75.000
+- Hydra Glow Toner (Hydrating): Rp78.000 (harga normal Rp98.000)
+
+### Mask
+- AHA BHA PHA Exfoliating Peeling Mask (Anti Dark Spot & PIE/PIH): Rp82.000 (harga normal Rp120.000)
+- Purifying Clay Mask (Deep Pore Cleansing): Rp72.000 (harga normal Rp95.000)
+- Exfoliating Mask (Smooth & Bright): Rp68.000 (harga normal Rp90.000)
+- Peel-Off Mask (Blackhead Care): Rp55.000 (harga normal Rp75.000)
+- Powder Mask (Calming): Rp62.000
+- Sheet Mask (Instant Hydration): Rp15.000
+- Sleeping Mask (Overnight Repair): Rp79.000 (harga normal Rp105.000)

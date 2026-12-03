@@ -1,23 +1,6 @@
-# GLOWLYN BEAUTY
+# Folder gambar
 
-Website landing page untuk GLOWLYN BEAUTY, brand perawatan kulit dengan konsep soft luxury beauty.
-
-## Isi Website
-- Beranda dan profil brand
-- Belanja
-- lacak pesanan
-- Kontak / pemesanan
-- promo
-- ulasan
-- FAQ
-
-## Teknologi
-- HTML
-- CSS
-- JavaScript
-
-## Cara Menjalankan
-Buka file `index.html` di browser.
-
-## Kontak
-WhatsApp: 085648720346
+Saat ini gambar dimuat dari URL di `assets/js/data/images.js`.
+Untuk memakai gambar lokal: simpan file di folder ini (mis. `hero-1.webp`),
+lalu ganti nilai `src` di `images.js` menjadi `assets/images/hero-1.webp`.
+Catat sumber dan izin pakai setiap aset.

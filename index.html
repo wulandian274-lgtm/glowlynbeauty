@@ -5,24 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>GLOWLYN Skincare - Soft Luxury Beauty</title>
   <meta name="theme-color" content="#8b4057">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://glowlynskincare.vercel.app/">
   <meta name="description" content="GLOWLYN Skincare: perawatan kulit lembut untuk merawat skin barrier, mengunci hidrasi, dan menghadirkan kulit cerah bercahaya.">
 
-  <!-- Ikon situs & pratinjau saat link dibagikan.
-       CATATAN: setelah website online, ganti og:image & twitter:image dengan alamat lengkap
-       (contoh: https://namadomainmu.com/assets/images/og-image.png) agar tampil di WhatsApp/Instagram. -->
+  <!-- Ikon situs & pratinjau saat link dibagikan. Jika memakai domain sendiri, ganti semua
+       alamat https://glowlynskincare.vercel.app di file ini, robots.txt, sitemap.xml, dan llms.txt. -->
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://glowlynskincare.vercel.app/">
   <meta property="og:site_name" content="GLOWLYN Beauty">
   <meta property="og:title" content="GLOWLYN Skincare - Soft Luxury Beauty">
   <meta property="og:description" content="Perawatan kulit lembut untuk merawat skin barrier, mengunci hidrasi, dan menghadirkan kulit cerah bercahaya.">
-  <meta property="og:image" content="assets/images/og-image.png">
+  <meta property="og:image" content="https://glowlynskincare.vercel.app/assets/images/og-image.png">
   <meta property="og:locale" content="id_ID">
+  <meta property="og:image:alt" content="GLOWLYN Skincare - Soft Luxury Beauty">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GLOWLYN Skincare - Soft Luxury Beauty">
   <meta name="twitter:description" content="Perawatan kulit lembut untuk kulit sehat dan bercahaya.">
-  <meta name="twitter:image" content="assets/images/og-image.png">
+  <meta name="twitter:image" content="https://glowlynskincare.vercel.app/assets/images/og-image.png">
 
   <!-- Font & ikon -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,6 +49,37 @@
   <link rel="stylesheet" href="assets/css/checkout.css">
   <link rel="stylesheet" href="assets/css/theme-glow.css">
   <link rel="stylesheet" href="assets/css/luxury.css">
+
+  <!-- Data terstruktur (schema.org) agar Google dan AI memahami brand ini -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://glowlynskincare.vercel.app/#organisasi",
+        "name": "GLOWLYN Skincare",
+        "url": "https://glowlynskincare.vercel.app/",
+        "logo": "https://glowlynskincare.vercel.app/assets/images/logo-glowlyn.png",
+        "description": "Brand perawatan kulit soft luxury dengan formula lembut untuk merawat skin barrier, mengunci hidrasi, dan menghadirkan kulit sehat bercahaya.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+62-856-4872-0346",
+          "contactType": "customer service",
+          "availableLanguage": "Indonesian"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://glowlynskincare.vercel.app/#website",
+        "url": "https://glowlynskincare.vercel.app/",
+        "name": "GLOWLYN Skincare",
+        "inLanguage": "id-ID",
+        "publisher": { "@id": "https://glowlynskincare.vercel.app/#organisasi" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 

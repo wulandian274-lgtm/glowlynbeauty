@@ -382,9 +382,8 @@ a, button { -webkit-tap-highlight-color: transparent; }
   /* Hero: teks tetap terbaca & tidak terpotong */
   .hero { padding-block: 0.9rem; }
   .hero__carousel { border-radius: 1.3rem; }
-  .hero__viewport { height: clamp(15rem, 62vw, 19rem); }
   .hero__overlay { max-width: none; padding: 1.25rem; background: linear-gradient(0deg, rgba(28, 27, 26, 0.82) 0%, rgba(28, 27, 26, 0.45) 55%, transparent 100%); justify-content: flex-end; }
-  .hero__title { font-size: 1.25rem; line-height: 1.25; }
+  .hero__title { font-size: 1.5rem; }
   .hero__text { font-size: 0.8125rem; margin-bottom: 1rem; }
   .hero__nav { width: 2.1rem; height: 2.1rem; }
 
